@@ -26,4 +26,4 @@ Wushu is my sport. I compete in **taolu**, which means routines: you perform a s
 
 [See every competition I have joined →](page.html?p=record)
 
-![competition day](photos/wushu-1.jpg) ![broadsword](photos/wushu-2.jpg) ![medals](photos/wushu-medals.jpg)
+![competition day](photos/wushu-1.jpg) ![broadsword](photos/wushu-2.jpg) ![medals](photos/wushu-medals.jpg) ![Wuzuquan, 2026](photos/wuzuquan.jpg)
