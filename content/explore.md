@@ -11,4 +11,4 @@ I believe childhood is the time to explore as much as possible, so I try a lot o
 
 [The full list of clubs and courses →](page.html?p=clubs)
 
-![Mount Kinabalu](photos/kinabalu.jpg) ![on the trail](photos/hiking.jpg) ![something I paint](photos/art-1.jpg) ![another drawing in grade 2](photos/art-2.jpg)
+![Mount Kinabalu](photos/kinabalu.jpg) ![on the trail](photos/hiking.jpg) ![something I painted](photos/art-1.jpg) ![another drawing in grade 2](photos/art-2.jpg)

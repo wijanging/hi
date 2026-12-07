@@ -4,7 +4,7 @@ Everything I have tried, newest first.
 
 | Year | What | Where |
 |------|------|-------|
-| 2024-2026 | German for Kids | Kukche Language |
+| 2024-now | German for Kids | Kukche Language |
 | 2024 | Anime Illustration Extracurricular | SBR |
 | 2024 | Renewable Energy Tycoon Game with Roblox Studio | Kalananti |
 | 2024 | Mathematics Club | JISMO |

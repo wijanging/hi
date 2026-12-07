@@ -54,7 +54,7 @@
       img.tabIndex = 0;
       img.setAttribute('role', 'button');
       img.title = 'Click to see it bigger';
-      if (img.complete && img.naturalWidth === 0) placeholder(img);
+      if (img.complete && img.naturalWidth === 0 && img.loading !== 'lazy') placeholder(img);
       else img.addEventListener('error', function () { placeholder(img); });
     });
     /* a paragraph that only holds photos becomes a photo row */
@@ -93,7 +93,10 @@
     return fetch(file, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (md) {
-        el.innerHTML = window.marked.parse(md);
+        var html = window.marked.parse(md);
+        /* photos further down the page wait until you scroll near them, so the top loads fast */
+        if (!el.classList.contains('hero-photo')) html = html.replace(/<img /g, '<img loading="lazy" decoding="async" ');
+        el.innerHTML = html;
         decorate(el);
         el.classList.add('ready');
       })
