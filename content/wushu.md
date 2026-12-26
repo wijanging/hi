@@ -15,6 +15,10 @@ Wushu is my sport. I compete in **taolu**, which means routines: you perform a s
 
 | Year | Competition | Result |
 |------|-------------|--------|
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Ji Sip Kun, Category C1 | Silver |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Sam Cien, Category C1 | Bronze |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Ngo Ho Cien, Category C1 | Bronze |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Pa Khak, Category C1 | Bronze |
 | 2026 | National Wushu Championship, Alam Sutera, Tangerang - Mixed Group Weapons Routine, Category C1 | Gold |
 | 2026 | Inter-School Wushu Championship, Bogor - Wuzuquan, Sam Cien, Category B | Gold |
 | 2026 | Inter-School Wushu Championship, Bogor - Wuzuquan, Ji Sip Kun, Category B | Gold |

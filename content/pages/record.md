@@ -6,6 +6,13 @@ Every competition I have joined, newest first.
 
 | Year | Competition | Result |
 |------|-------------|--------|
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Ji Sip Kun (Five Ancestors Fist, Twenty Strikes), Category C1 | Silver |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Sam Cien (Five Ancestors Fist, Three Battles), Category C1 | Bronze |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Ngo Ho Cien (Five Ancestors Fist, Five Tigers Battle), Category C1 | Bronze |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Wuzuquan, Pa Khak (Five Ancestors Fist, Striking the Corners), Category C1 | Bronze |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Changquan, Category B | Participant |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Daoshu, Category B | Participant |
+| 2026 | WUGAMES, Wushu National Open Tournament, University of Indonesia - Gunshu, Category B | Participant |
 | 2026 | National Wushu Championship, Alam Sutera, Tangerang - Mixed Group Weapons Routine, Category C1 | Gold |
 | 2026 | Inter-School Wushu Championship, Bogor - Wuzuquan, Sam Cien (Five Ancestors Fist, Three Battles), Category B | Gold |
 | 2026 | Inter-School Wushu Championship, Bogor - Wuzuquan, Ji Sip Kun (Five Ancestors Fist, Twenty Strikes), Category B | Gold |
