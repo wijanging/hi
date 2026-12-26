@@ -10,6 +10,10 @@ Wushu is my sport. I compete in **taolu**, which means routines: you perform a s
 - **Daoshu** - Broadsword routine
 - **Gunshu** - Cudgel routine
 - **Wuzuquan** - Five Ancestors Fist, traditional kung fu
+  - **Sam Cien** - Three Battles
+  - **Ngo Ho Cien** - Five Tigers Battle
+  - **Ji Sip Kun** - Twenty Strikes
+  - **Pa Khak** - Striking the Corners
 
 ## Best results so far
 
