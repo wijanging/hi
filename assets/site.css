@@ -175,6 +175,7 @@ main.solo { margin-top: 44px; }
 .md strong { font-weight: 700; background: linear-gradient(transparent 62%, color-mix(in srgb, var(--pop) 70%, transparent) 62%); }
 .md ul { padding-left: 0; list-style: none; }
 .md ul li { position: relative; padding-left: 28px; margin-bottom: 7px; }
+.md li > ul { margin: 7px 0 0; }
 .md ul li::before { content: "✦"; position: absolute; left: 2px; color: var(--pop); -webkit-text-stroke: .6px var(--ink); }
 .t-ink .md ul li::before { -webkit-text-stroke: 0; }
 .md blockquote {
